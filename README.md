@@ -1,91 +1,154 @@
 <div align="center">
 
-# Enoch Eyitayo
+```
+███████╗███╗   ██╗ ██████╗  ██████╗██╗  ██╗
+██╔════╝████╗  ██║██╔═══██╗██╔════╝██║  ██║
+█████╗  ██╔██╗ ██║██║   ██║██║     ███████║
+██╔══╝  ██║╚██╗██║██║   ██║██║     ██╔══██║
+███████╗██║ ╚████║╚██████╔╝╚██████╗██║  ██║
+╚══════╝╚═╝  ╚═══╝ ╚═════╝  ╚═════╝╚═╝  ╚═╝
+```
 
-**Computer Science · AI · Full-Stack · Robotics**
+### `> building the future, one commit at a time`
 
-*Building things that actually work.*
-
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=flat&logo=Twitter&logoColor=white)](https://twitter.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:enocheyitayo@gmail.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=CS+Student+%7C+AI+Enthusiast+%7C+Full-Stack+Builder;Turning+ideas+into+real-world+products;Exploring+the+edge+of+what's+possible)](https://git.io/typing-svg)
 
 </div>
 
 ---
 
-## About
+## `01` — About Me
 
-CS student obsessed with building intelligent systems and real-world software products. I work at the intersection of AI, full-stack engineering, and hardware — from training models to shipping production apps to programming microcontrollers.
+```python
+class EnochEyitayo:
+    name       = "Enoch Eyitayo"
+    role       = "Computer Science Student"
+    location   = "Nigeria 🌍"
+    mindset    = "Builder. Thinker. Relentless learner."
 
-Currently focused on making software that solves actual problems, not just demo projects.
+    interests  = [
+        "Artificial Intelligence & ML",
+        "Full-Stack Development",
+        "IoT & Robotics",
+        "Real-World Software Products",
+        "Startup-Style Projects",
+    ]
+
+    mission    = "Bridge the gap between cutting-edge AI and products people actually use."
+    status     = "Always building something."
+```
+
+I'm a CS student with a builder's mentality — I don't just study technology, I create with it.  
+Whether it's training models, wiring sensors, or shipping full-stack apps, I care about work that **solves real problems**.
 
 ---
 
-## What I'm Building
+## `02` — Current Focus
 
-- **FLYOXRA** — luxury charter platform for private jets, helicopters, air ambulances and yachts. Full-stack, production-grade, live users.
-- Exploring agentic AI systems and automation pipelines
-- IoT projects combining Arduino with cloud infrastructure
+- 🧠 **Deep-diving into AI/ML** — from fundamentals to applied intelligence
+- 🏗️ **Shipping full-stack products** that solve real, tangible problems
+- 🤖 **Experimenting at the edge** — where software meets the physical world (IoT & robotics)
+- 🚀 **Thinking like a founder** — product-first, execution-obsessed
+- ☁️ **Leveling up on cloud architecture** with AWS
 
 ---
 
-## Stack
+## `03` — Tech Stack
+
+<div align="center">
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-0A0A0A?style=for-the-badge&logo=python&logoColor=00D9FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-0A0A0A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-0A0A0A?style=for-the-badge&logo=typescript&logoColor=3178C6)
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+![React](https://img.shields.io/badge/React-0A0A0A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-0A0A0A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
 
-**Backend & Infra**
+**Backend & Cloud**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
-![Appwrite](https://img.shields.io/badge/Appwrite-F02E65?style=flat&logo=appwrite&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazonaws&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-0A0A0A?style=for-the-badge&logo=node.js&logoColor=68A063)
+![AWS](https://img.shields.io/badge/AWS-0A0A0A?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
+![Supabase](https://img.shields.io/badge/Supabase-0A0A0A?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+![Appwrite](https://img.shields.io/badge/Appwrite-0A0A0A?style=for-the-badge&logo=appwrite&logoColor=FD366E)
 
-**Hardware**
+**Hardware & Embedded**
 
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
-
----
-
-## Interests
-
-```
-Artificial Intelligence · LLMs · Automation · Robotics
-Full-Stack Engineering · IoT · Startup Products · Scalable Systems
-```
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-![Enoch's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e)
+![Arduino](https://img.shields.io/badge/Arduino-0A0A0A?style=for-the-badge&logo=arduino&logoColor=00979D)
 
 </div>
 
 ---
 
-## Philosophy
+## `04` — GitHub Stats
 
-> *Ship fast. Learn faster. Build things that last.*
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=enochiitayo&show_icons=true&theme=chartreuse-dark&bg_color=0D0D0D&border_color=00D9FF&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF&hide_border=false" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=enochiitayo&layout=compact&theme=chartreuse-dark&bg_color=0D0D0D&border_color=00D9FF&title_color=00D9FF&text_color=FFFFFF" />
+
+</div>
+
+<div align="center">
+
+![GitHub Streak](https://streak-stats.demolab.com?user=enochiitayo&theme=dark&background=0D0D0D&border=00D9FF&stroke=00D9FF&ring=00D9FF&fire=FF6B35&currStreakLabel=00D9FF&sideLabels=FFFFFF&dates=AAAAAA)
+
+</div>
+
+---
+
+## `05` — Logs & Activity
+
+```bash
+$ git log --oneline --graph --all
+
+* 🧠 Exploring LLMs and real-world AI applications
+* ⚙️  Building full-stack apps with React + Supabase
+* 📡 Tinkering with Arduino-based IoT experiments
+* 📦 Shipping startup-ready MVPs
+* ☁️  Learning AWS cloud infrastructure
+* 🔭 Studying CS fundamentals with depth
+```
+
+---
+
+## `06` — Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/enocheyitayo)
+[![Twitter/X](https://img.shields.io/badge/Twitter%2FX-0A0A0A?style=for-the-badge&logo=x&logoColor=FFFFFF)](https://twitter.com/enocheyitayo)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=safari&logoColor=00D9FF)](https://enocheyitayo.dev)
+[![Email](https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:enoch@example.com)
+
+</div>
+
+---
+
+## `07` — Transmission
+
+<div align="center">
+
+> *"The best way to predict the future is to build it."*
+>
+> — A builder's creed
+
+---
+
+```
+[ STATUS: ONLINE ] [ MODE: BUILD ] [ SIGNAL: STRONG ]
+```
+
+![Visitor Count](https://komarev.com/ghpvc/?username=enochiitayo&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS)
+
+</div>
 
 ---
 
 <div align="center">
-
-*Open to collabs, internships, and interesting problems.*
-
+  <sub>⚡ Enoch Eyitayo — CS Student · AI Engineer in Progress · Builder of Real Things</sub>
 </div>
