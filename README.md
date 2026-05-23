@@ -11,7 +11,7 @@
 
 ### `> building the future, one commit at a time`
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=CS+Student+%7C+AI+Enthusiast+%7C+Full-Stack+Builder;Turning+ideas+into+real-world+products;Exploring+the+edge+of+what's+possible)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=CS+Student+%7C+AI+Enthusiast+%7C+Full-Stack+Builder;Co-building+Flyooxra+%F0%9F%9A%80;Turning+ideas+into+real-world+products;Exploring+the+edge+of+what's+possible)](https://git.io/typing-svg)
 
 </div>
 
@@ -34,6 +34,7 @@ class EnochEyitayo:
         "Startup-Style Projects",
     ]
 
+    currently  = "Building @ Flyooxra 🚀"
     mission    = "Bridge the gap between cutting-edge AI and products people actually use."
     status     = "Always building something."
 ```
@@ -43,17 +44,55 @@ Whether it's training models, wiring sensors, or shipping full-stack apps, I car
 
 ---
 
-## `02` — Current Focus
+## `02` — Experience
+
+### 🚀 Flyooxra — *Startup (Current)*
+> Full-Stack Developer & Co-Builder
+
+Actively building and shipping product at **Flyooxra** — a startup focused on real-world impact.
+Working across the full stack: frontend, backend, and product thinking.
+
+### 🏢 Global Summit Technologies Ltd — *Internship*
+> Software Development Intern
+
+Gained hands-on experience in professional software development environments,
+working on real client-facing projects and internal tools.
+
+### 🏢 Tranarc — *Internship*
+> Software Development Intern
+
+Contributed to innovative software products built for global markets, right out of Nigeria.
+
+---
+
+## `03` — Current Focus
 
 - 🧠 **Deep-diving into AI/ML** — from fundamentals to applied intelligence
-- 🏗️ **Shipping full-stack products** that solve real, tangible problems
+- 🏗️ **Shipping full-stack products** at Flyooxra that solve real, tangible problems
 - 🤖 **Experimenting at the edge** — where software meets the physical world (IoT & robotics)
 - 🚀 **Thinking like a founder** — product-first, execution-obsessed
 - ☁️ **Leveling up on cloud architecture** with AWS
 
 ---
 
-## `03` — Tech Stack
+## `04` — Things I've Built
+
+> *A selection of projects from my repos — ideas turned into code.*
+
+| Project | What it is | Stack |
+|--------|------------|-------|
+| [**Flyoxra-MVP**](https://github.com/enocheyitayo-droid/Flyoxra-MVP) | 🚀 MVP for the Flyooxra startup | JavaScript |
+| [**lets-play**](https://github.com/enocheyitayo-droid/lets-play) | 🎮 A fun interactive project | TypeScript |
+| [**omds**](https://github.com/enocheyitayo-droid/omds) | ⚙️ Just fun — experiments & tinkering | TypeScript |
+| [**low-income-organization**](https://github.com/enocheyitayo-droid/low-income-organization) | 🌍 Social impact-focused project | JavaScript |
+| [**my-best-friend-**](https://github.com/enocheyitayo-droid/my-best-friend-) | 💡 Personal project | JavaScript |
+| [**FOR-SCHOOL**](https://github.com/enocheyitayo-droid/FOR-SCHOOL) | 📚 Academic work & experiments | HTML |
+
+> 🔍 *Explore all my repos to see what I'm working on →* [**github.com/enocheyitayo-droid**](https://github.com/enocheyitayo-droid?tab=repositories)
+
+---
+
+## `05` — Tech Stack
 
 <div align="center">
 
@@ -83,29 +122,30 @@ Whether it's training models, wiring sensors, or shipping full-stack apps, I car
 
 ---
 
-## `04` — GitHub Stats
+## `06` — GitHub Stats
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=enochiitayo&show_icons=true&theme=chartreuse-dark&bg_color=0D0D0D&border_color=00D9FF&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF&hide_border=false" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=enocheyitayo-droid&show_icons=true&theme=chartreuse-dark&bg_color=0D0D0D&border_color=00D9FF&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF&hide_border=false" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=enochiitayo&layout=compact&theme=chartreuse-dark&bg_color=0D0D0D&border_color=00D9FF&title_color=00D9FF&text_color=FFFFFF" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=enocheyitayo-droid&layout=compact&theme=chartreuse-dark&bg_color=0D0D0D&border_color=00D9FF&title_color=00D9FF&text_color=FFFFFF" />
 
 </div>
 
 <div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=enochiitayo&theme=dark&background=0D0D0D&border=00D9FF&stroke=00D9FF&ring=00D9FF&fire=FF6B35&currStreakLabel=00D9FF&sideLabels=FFFFFF&dates=AAAAAA)
+![GitHub Streak](https://streak-stats.demolab.com?user=enocheyitayo-droid&theme=dark&background=0D0D0D&border=00D9FF&stroke=00D9FF&ring=00D9FF&fire=FF6B35&currStreakLabel=00D9FF&sideLabels=FFFFFF&dates=AAAAAA)
 
 </div>
 
 ---
 
-## `05` — Logs & Activity
+## `07` — Logs & Activity
 
 ```bash
 $ git log --oneline --graph --all
 
+* 🚀 Shipping product @ Flyooxra startup
 * 🧠 Exploring LLMs and real-world AI applications
 * ⚙️  Building full-stack apps with React + Supabase
 * 📡 Tinkering with Arduino-based IoT experiments
@@ -116,26 +156,23 @@ $ git log --oneline --graph --all
 
 ---
 
-## `06` — Connect
+## `08` — Connect
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/enocheyitayo)
-[![Twitter/X](https://img.shields.io/badge/Twitter%2FX-0A0A0A?style=for-the-badge&logo=x&logoColor=FFFFFF)](https://twitter.com/enocheyitayo)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=safari&logoColor=00D9FF)](https://enocheyitayo.dev)
-[![Email](https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:enoch@example.com)
+[![Email](https://img.shields.io/badge/enocheyitayo@gmail.com-0A0A0A?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:enocheyitayo@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/enocheyitayo-droid)
+[![Flyooxra](https://img.shields.io/badge/Flyooxra-0A0A0A?style=for-the-badge&logo=rocket&logoColor=FF6B35)](https://github.com/enocheyitayo-droid/Flyoxra-MVP)
 
 </div>
 
 ---
 
-## `07` — Transmission
+## `09` — Transmission
 
 <div align="center">
 
 > *"The best way to predict the future is to build it."*
->
-> — A builder's creed
 
 ---
 
@@ -143,12 +180,12 @@ $ git log --oneline --graph --all
 [ STATUS: ONLINE ] [ MODE: BUILD ] [ SIGNAL: STRONG ]
 ```
 
-![Visitor Count](https://komarev.com/ghpvc/?username=enochiitayo&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS)
+![Visitor Count](https://komarev.com/ghpvc/?username=enocheyitayo-droid&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
 ---
 
 <div align="center">
-  <sub>⚡ Enoch Eyitayo — CS Student · AI Engineer in Progress · Builder of Real Things</sub>
+  <sub>⚡ Enoch Eyitayo — CS Student · Startup Builder @ Flyooxra · AI Engineer in Progress</sub>
 </div>
